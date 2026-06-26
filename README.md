@@ -1,2 +1,28 @@
-# VLSI-Internship-Task1
-Task 1 of VLSI Internship – Introduction to VLSI Design Flow, Logic Gates Simulation, Truth Tables, and Half Adder Implementation using Logisim.
+# VLSI Internship – Task 1
+
+## Introduction
+This repository contains the work completed for Task 1 of the VLSI Internship program.
+
+## Topics Covered
+* Introduction to VLSI
+* VLSI Design Flow
+* Digital Logic Fundamentals
+* Logic Gates (AND, OR, NOT, NAND, NOR, XOR)
+* Truth Tables
+* Half Adder Design and Simulation
+
+## Tools Used
+* Logisim
+* PDF Documentation
+
+## Files Included
+* VLSI_Task1_Report_Complete.pdf
+* Logic Gate Simulation Screenshots
+* Half Adder Simulation Screenshot
+
+## Results
+All logic gates were simulated and verified using their truth tables. A Half Adder circuit was implemented successfully and tested for all possible input combinations.
+
+## Author
+Himanshu Matoria
+B.Tech (Electronics and Communication Engineering)
