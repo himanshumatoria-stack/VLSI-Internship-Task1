@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Logic Gates" src="https://github.com/user-attachments/assets/d80be9f8-aa1b-4938-8437-bba68ec3291c" />
+<img width="1920" height="1080" alt="Half Adder" src="https://github.com/user-attachments/assets/9424f585-03d5-45ee-92b2-275c5e53973a" />
 # VLSI Internship – Task 1
 
 ## Introduction
